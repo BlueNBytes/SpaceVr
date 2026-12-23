@@ -1,0 +1,14 @@
+{
+  
+  "apps": [
+    {
+      "id": "Game_101",
+      "name": "beat saber",
+      "category": "game",
+      "price": "free",
+      "available":"false",
+      "tags": ["rhythm", "game", "free"],
+      "fileLocation": "beatsaber/"
+    }
+  ]
+}
