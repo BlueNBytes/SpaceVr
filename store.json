@@ -8,7 +8,8 @@
       "price": "free",
       "available":"false",
       "tags": ["rhythm", "game", "free"],
-      "fileLocation": "beatsaber/"
+      "fileLocation": "beatsaber/",
+      "description": "Beat Saber is a virtual reality rhythm game where players slash blocks representing musical beats with a pair of energy blades."
     }
   ]
 }
