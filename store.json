@@ -8,8 +8,18 @@
       "price": "free",
       "available":"true",
       "tags": ["V-pet", "game", "free"],
-      "fileLocation": "bytemon/bytemon.html",
+      "fileLocation": "bytemon/Bytemon.html",
       "description": "Bytemon is a virtual pet game where players can raise and care for their digital companion."
+    },
+     {
+      "id": "Game_102",
+      "name": "card01",
+      "category": "game",
+      "price": "free",
+      "available":"true",
+      "tags": ["V-pet", "game", "free"],
+      "fileLocation": "card01/Card01.html",
+      "description": "card01 is a simple card game, a repackaging of the classic tick tack toe but with more strategy."
     }
   ]
 }
