@@ -3,13 +3,13 @@
   "apps": [
     {
       "id": "Game_101",
-      "name": "beat saber",
+      "name": "Bytemon",
       "category": "game",
       "price": "free",
-      "available":"false",
-      "tags": ["rhythm", "game", "free"],
-      "fileLocation": "beatsaber/",
-      "description": "Beat Saber is a virtual reality rhythm game where players slash blocks representing musical beats with a pair of energy blades."
+      "available":"true",
+      "tags": ["V-pet", "game", "free"],
+      "fileLocation": "bytemon/bytemon.html",
+      "description": "Bytemon is a virtual pet game where players can raise and care for their digital companion."
     }
   ]
 }
